@@ -10,6 +10,7 @@ My print files, mostly OrcaSlicer projects (`.3mf`) for a Creality Ender-3 V3 KE
 | [`figures-and-toys/`](figures-and-toys) | Figures, busts, LEGO-style bricks, Dummy 13 and Lucky 13 | 25 |
 | [`grisu/`](grisu) | The Grisú mascot and its Blender source (my own) | 5 |
 | [`home/`](home) | Home: soap, sponge, toothbrush, napkins, hooks | 10 |
+| [`orca-presets/`](orca-presets) | My OrcaSlicer presets for a Creality Ender-3 V3 KE | 7 |
 | [`pc/`](pc) | PC fans and frames | 5 |
 | [`phone-tablet-audio/`](phone-tablet-audio) | Stands, docks and holders for phone, tablet, watch and headphones | 26 |
 | [`robotics/`](robotics) | SO-ARM100 arms, robot cars, planetary gearbox, small sketches | 38 |
@@ -21,7 +22,7 @@ Names are lower case with hyphens and say what is on the plate. The SO-ARM100 fi
 
 ## Whose models are these
 
-Most models here are by other people. Their licence stays with their author, and the `LICENSE` file of this repository covers only my own files: `grisu/` and the plate layouts. The author of every model is not noted down yet. If one is yours and you want a credit line or want it removed, open an issue.
+Most models here are by other people. Their licence stays with their author, and the `LICENSE` file of this repository covers only my own files: `grisu/`, `orca-presets/` and the plate layouts. The author of every model is not noted down yet. If one is yours and you want a credit line or want it removed, open an issue.
 
 Known sources:
 
