@@ -15,6 +15,8 @@ In `ender3-v3-ke-0.2mm-nozzle/`. OrcaSlicer has a 0.2 mm printer for the KE, but
 | `4-filament-pla-plus-0.2-nozzle.json` | PLA+ at 220 C, flow limited to 2 mm3/s |
 | `5-filament-pla-0.2-nozzle.json` | PLA at 215 C, flow limited to 2 mm3/s |
 
+**Support gap (Top Z distance):** 0.265 mm, so the supports are easier to snap off. OrcaSlicer rounds it to whole layers: it leaves 0.24 mm at 0.08 and 0.12 mm layers. For a smoother underside set 0.16.
+
 **After every nozzle change:** heat the nozzle, tighten it hot, run the printer's self-check (Z offset and input shaping), then print one small figure before a long one.
 
 **Do not use** glow, sparkle, marble, wood, carbon or glass filled filament with this nozzle: the particles block it. Matte PLA has filler too, and people report mixed results.

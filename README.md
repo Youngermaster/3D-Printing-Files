@@ -8,6 +8,7 @@ My print files, mostly OrcaSlicer projects (`.3mf`) for a Creality Ender-3 V3 KE
 | [`bookmarks-and-clips/`](bookmarks-and-clips) | Bookmarks and page clips | 6 |
 | [`desk/`](desk) | Desk: valet tray, monitor stands | 4 |
 | [`figures-and-toys/`](figures-and-toys) | Figures, busts, LEGO-style bricks, Dummy 13 and Lucky 13 | 25 |
+| [`figurines/`](figurines) | Figurines for painting: links to every model, files only for the set that may be shared | 7 |
 | [`grisu/`](grisu) | The Grisú mascot and its Blender source (my own) | 5 |
 | [`home/`](home) | Home: soap, sponge, toothbrush, napkins, hooks | 10 |
 | [`orca-presets/`](orca-presets) | My OrcaSlicer presets for a Creality Ender-3 V3 KE | 7 |
@@ -27,6 +28,7 @@ Most models here are by other people. Their licence stays with their author, and
 Known sources:
 
 - `figures-and-toys/dummy-13-lamp/`: [Dummy 13](https://www.printables.com/model/981111-dummy-13-version-10) by Gabriel Rosiak (soozafone), CC BY 4.0, and the [Dummy 13 GU10 Lamp Remix](https://www.printables.com/model/1147982-dummy-13-gu10-lamp-remix) by SpaceKaseJase, CC BY-NC-SA 4.0. Arranged on plates by me.
+- `figurines/necromancer-and-skeletons/`: [Necromancer and skeletons miniature set](https://makerworld.com/en/models/158056) by Darkwing, CC BY-NC-SA 4.0, based on [Necromancer and skeleton miniatures](https://www.thingiverse.com/thing:3467957) by Ilhadiel, CC BY-NC 4.0. Supports and settings by me.
 - `robotics/so-arm100/`: [SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100) by The Robot Studio, Apache-2.0. Some optional parts are by others.
 
 Models that may not be shared again are kept out of this repository.
