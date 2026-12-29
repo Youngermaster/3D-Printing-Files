@@ -1,1 +1,4 @@
 .DS_Store
+
+# Models whose licence does not allow re-sharing, or was not checked. They stay on my computer.
+_local-only/
